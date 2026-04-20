@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<docs>
+	<members name="generat.Generate">
+		<generat>
+			<summary>
+				the main program is generat
+				generates a unique employee ID based on the first letter of the name, the first letter of the last name, the hire date, and a sequence number. The format of the employee ID is as follows
+			</summary>
+			<list type="bullet">
+				<item>First letter of the name</item>
+				<item>First letter of the last name</item>
+				<item>Year of hire (last two digits)</item>
+				<item>Month of hire (two digits)</item>
+				<item>Day of hire (two digits)</item>
+				<item>Sequence number (three digits)</item>
+
+			</list>
+
+
+			<param name="name">The first name of the employee.</param>
+			<param name="lname">The last name of the employee.</param>
+			<param name="hireDate">The hire date of the employee.</param>
+			<example>
+				<code>
+					var employeeId = generat.Generate("John", "Doe", DateTime.Now);
+
+				</code>
+
+			</example>
+			<exception cref="InvalidOperationException">Thrown when the name, last name, or hire date is invalid.</exception>
+		</generat>
+	</members>
+		</docs>
